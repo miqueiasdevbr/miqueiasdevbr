@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou o Miquéias 👋
 
-<!--
-**miqueiasdevbr/miqueiasdevbr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Desenvolvimento Web  
+📚 Atualmente aprendendo HTML, CSS, JavaScript e PHP  
+🚀 Construindo projetos para meu portfólio
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Tecnologias em aprendizado
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+
+---
+
+## 🎯 Objetivo
+Me tornar um Desenvolvedor Full Stack e construir projetos reais.
+
+---
+
+⭐ Sempre aprendendo algo novo todos os dias!
